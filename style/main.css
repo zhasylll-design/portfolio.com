@@ -22,6 +22,14 @@ body{
             li{
                 font-size: 18px;
                 font-weight: 500;
+                .profile_pic{
+                    display:inline-block;
+                    height: 40px;
+                    width:40px;
+                    background-color: var(--main_color);
+                    mask: url('../assets/icons/account-logo.svg') no-repeat center / contain;
+                    -webkit-mask: url('../assets/icons/account-logo.svg') no-repeat center / contain;
+                }
             }
         }
     }
@@ -46,14 +54,18 @@ body{
         }
     }
     #main_button{
-        height: 50px;
-        width: 200px;
+        height: 60px;
+        width: 250px;
         font-size:20px;
         background-color: var(--main_color);
         border-radius: 15px;
         color: var(--background_color);
         cursor: pointer;
         box-shadow: 0 0 20px 0 var(--main_color);
+    }
+    p{
+        margin-bottom: 250px;
+        font-size: 18px;
     }
 }
 
@@ -66,7 +78,7 @@ body{
 
     background: radial-gradient(
         ellipse,
-        color-mix(in srgb, var(--main_color) 70%, transparent) 0%,
+        color-mix(in srgb, var(--main_color) 40%, transparent) 0%,
         color-mix(in srgb, var(--main_color) 20%, transparent) 40%,
         transparent 70%
     );
@@ -79,4 +91,12 @@ body{
 
     z-index: -1;
     pointer-events: none;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: var(--body_padding);
 }

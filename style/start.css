@@ -1,0 +1,89 @@
+body{
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: var(--body_padding);
+    grid-template-rows: calc(10vh - var(--body_padding)) calc(80vh - var(--body_padding)) calc(10vh - var(--body_padding));
+    --body_padding:50px;
+}
+
+.header {
+    display: flex;
+    color:var(--main_color);
+    align-items: center;
+    #logo{
+        flex: 1 0 auto;
+    }
+    .navigation{
+        ul{
+            display:flex;
+            list-style-type: none;
+            align-items: center;
+            gap:30px;
+            li{
+                font-size: 18px;
+                font-weight: 500;
+                .profile_pic{
+                    display:inline-block;
+                    height: 40px;
+                    width:40px;
+                    background-color: var(--main_color);
+                    mask: url('../assets/icons/account-logo.svg') no-repeat center / contain;
+                    -webkit-mask: url('../assets/icons/account-logo.svg') no-repeat center / contain;
+                }
+            }
+        }
+    }
+}
+
+.main{
+    padding: calc(var(--body_padding) / 2);
+    color: var(--background_color);
+    display: flex;
+    justify-content: center;
+    .form{
+        background-color: color-mix(in srgb, var(--main_color) 50%, transparent);
+        padding: 25px;
+        height: 100%;
+        width: 50%;
+        border-radius: 25px;
+        #project_form{
+            padding:15px;
+            display: flex;
+            flex-direction: column;
+            label{
+                margin-top: 5px;
+            }
+            input,
+            textArea,
+            select{
+                border-radius: 8px;
+                padding:4px;
+                margin-top: 5px;
+            }
+            #project_name{
+                height: 30px;
+            }
+            #project_description{
+                resize:none;
+            }
+            #form_header{
+                display: flex;
+                align-items: center;
+                margin-bottom: 10px;
+                legend{
+                    font-size: 30px;
+                    font-weight: 900;
+                    flex: 1 0 auto;
+                }
+                .required_mark{
+                    background-color: var(--background_color);
+                    color: var(--main_color);
+                    border-radius: 25px;
+                    height: 50%;
+                    padding: 5px 10px 5px 10px;
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+}

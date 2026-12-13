@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in</title>
+    <link href="../style.css" rel="stylesheet">
+    <link href="../style/start.css" rel="stylesheet">
+</head>
+<body>
+    <div class="header">
+        <h1 id="logo"><a href="../index.html">Portfolio.com</a></h1>
+        <nav class="navigation">
+            <ul>
+                <li><a href='#'>Home</a></li>
+                <li><a href='#'>About</a></li>
+                <li><a href='#'>Projects</a></li>
+                <li><a href='#' class="profile_pic"></a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="main">
+        <div class="form">
+            <form id="project_form">
+                <div id="form_header">
+                    <legend>New project</legend>
+                    <div class="required_mark">Required field marked *</div>
+                </div>
+                <label for="project_name"><b>Project name *</b></label>
+                <input id="project_name" name="project_name" placeholder="e.g. Personal Portfolio" type="text">
+                <label for="project_description"><b>Short description</b></label>
+                <textarea id="project_description" name="project_description" placeholder="What is this project about?" type="text" rows="4"></textarea>
+                <label for="project_category"><b>Project category *</b></label>
+                <select id="project_category">
+                    <option value="">--Please choose an option--</option>
+                    <option value="design">Designing portfolio</option>
+                    <option value="development">Development portfolio</option>
+                    <option value="photographing">Photographing portfolio</option>
+                    <option value="student">Student portfolio</option>
+                </select> 
+            </form>
+        </div>
+    </div>
+</body>
+</html>
