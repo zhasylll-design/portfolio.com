@@ -92,11 +92,3 @@ body{
     z-index: -1;
     pointer-events: none;
 }
-
-.footer{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    padding-top: var(--body_padding);
-}

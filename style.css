@@ -57,3 +57,11 @@ a:active{
         opacity: 1;
     }
 }
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: var(--body_padding);
+}

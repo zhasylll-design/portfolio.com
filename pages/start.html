@@ -6,6 +6,7 @@
     <title>Sign in</title>
     <link href="../style.css" rel="stylesheet">
     <link href="../style/start.css" rel="stylesheet">
+    <script src="../scripts/start.js" defer></script>
 </head>
 <body>
     <div class="header">
@@ -37,9 +38,22 @@
                     <option value="development">Development portfolio</option>
                     <option value="photographing">Photographing portfolio</option>
                     <option value="student">Student portfolio</option>
-                </select> 
+                </select>
+                <label for="project_skills"><b>Skills</b></label>
+                <input name="project_skills" id="project_skills" placeholder="Enter skills you have shown in this project">
+                <label for="project_thumbnail" class="upload hover">
+                    <span>+</span>
+                    <p>Click to upload an image</p>
+                    <small>PNG, JPG or WEBP(max 5MB)</small>
+                </label>
+                <input type="file" id="project_thumbnail" accept="image/*" hidden>
+                <button type="submit">Create</button>
             </form>
         </div>
+    </div>
+    <div class="footer">
+        <p>Made by <u>Zhasylll</u></p>
+        <a href="https://www.t.me/a09930j67">Contact me</a>
     </div>
 </body>
 </html>
