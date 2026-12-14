@@ -1,44 +1,6 @@
-body{
-    display: grid;
-    grid-template-columns: 1fr;
-    padding: var(--body_padding);
-    grid-template-rows: calc(10vh - var(--body_padding)) calc(80vh - var(--body_padding)) calc(10vh - var(--body_padding));
-    --body_padding:50px;
-}
-
-
 .hover:hover{
     background-color: color-mix(in srgb, var(--background_color) 75%, transparent) !important;
     cursor: pointer;
-}
-
-.header {
-    display: flex;
-    color:var(--main_color);
-    align-items: center;
-    #logo{
-        flex: 1 0 auto;
-    }
-    .navigation{
-        ul{
-            display:flex;
-            list-style-type: none;
-            align-items: center;
-            gap:30px;
-            li{
-                font-size: 18px;
-                font-weight: 500;
-                .profile_pic{
-                    display:inline-block;
-                    height: 40px;
-                    width:40px;
-                    background-color: var(--main_color);
-                    mask: url('../assets/icons/account-logo.svg') no-repeat center / contain;
-                    -webkit-mask: url('../assets/icons/account-logo.svg') no-repeat center / contain;
-                }
-            }
-        }
-    }
 }
 
 .main{

@@ -1,15 +1,26 @@
 const form = document.getElementById('project_form');
 const thumbnail = document.getElementById('project_thumbnail');
 
+projects = []
+
 form.addEventListener('submit', (event) => {
     event.preventDefault();
-
 
     const name = document.getElementById('project_name').value;
     const description = document.getElementById('project_description').value;
     const category = document.getElementById('project_category').value;
     const skills = document.getElementById("project_skills").value;
     const photo = thumbnail.files[0];
+
+    projects.push({
+        name: name,
+        description: description,
+        category: category,
+        skills: skills,
+        photo: photo,
+    })
+
+    window.location.href = './projects.html';
 })
 
 let photoURL = null;
@@ -60,3 +71,4 @@ thumbnail.addEventListener('change', () => {
         label.classList.add('hover');
     })
 })
+

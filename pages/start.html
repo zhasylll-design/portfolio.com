@@ -15,7 +15,7 @@
             <ul>
                 <li><a href='#'>Home</a></li>
                 <li><a href='#'>About</a></li>
-                <li><a href='#'>Projects</a></li>
+                <li><a href='../pages/projects.html'>Projects</a></li>
                 <li><a href='#' class="profile_pic"></a></li>
             </ul>
         </nav>
@@ -28,11 +28,11 @@
                     <div class="required_mark">Required field marked *</div>
                 </div>
                 <label for="project_name"><b>Project name *</b></label>
-                <input id="project_name" name="project_name" placeholder="e.g. Personal Portfolio" type="text">
+                <input id="project_name" name="project_name" placeholder="e.g. Personal Portfolio" type="text" required>
                 <label for="project_description"><b>Short description</b></label>
                 <textarea id="project_description" name="project_description" placeholder="What is this project about?" type="text" rows="4"></textarea>
                 <label for="project_category"><b>Project category *</b></label>
-                <select id="project_category">
+                <select id="project_category" required>
                     <option value="">--Please choose an option--</option>
                     <option value="design">Designing portfolio</option>
                     <option value="development">Development portfolio</option>
